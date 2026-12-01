@@ -2,7 +2,7 @@
 **Effective / last updated:** 1 December 2026
 
 ## 1. Service provider
-RIVAL – “Challenge your friends” is operated by **Ruha Dávid**, 9124 Gyömöre, Pince sor 98., Hungary. Contact: **ruhadavid@gmail.com** (“Operator”).
+RIVAL – “Challenge your friends” is operated by **Ruha Dávid**. Contact: **ruhadavid@gmail.com** (“Operator”).
 
 ## 2. Scope and acceptance
 These Terms govern access to and use of the RIVAL mobile application and related services. By creating an account or using RIVAL, you agree to these Terms and the Privacy Policy. If you do not agree, do not use the service.
