@@ -2,7 +2,7 @@
 **Hatálybalépés / utolsó frissítés:** 2026. december 1.
 
 ## 1. Szolgáltató
-A RIVAL – „Challenge your friends” alkalmazás üzemeltetője **Ruha Dávid**, 9124 Gyömöre, Pince sor 98., Magyarország. Kapcsolat: **ruhadavid@gmail.com** (a továbbiakban: Üzemeltető).
+A RIVAL – „Challenge your friends” alkalmazás üzemeltetője **Ruha Dávid**. Kapcsolat: **ruhadavid@gmail.com** (a továbbiakban: Üzemeltető).
 
 ## 2. Hatály és elfogadás
 A jelen feltételek a RIVAL mobilalkalmazás és kapcsolódó szolgáltatások használatára vonatkoznak. Fiók létrehozásával vagy az alkalmazás használatával elfogadod a feltételeket és az Adatvédelmi tájékoztatót. Ha nem fogadod el őket, ne használd a szolgáltatást.
