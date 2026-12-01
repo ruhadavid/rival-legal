@@ -3,7 +3,6 @@
 
 ## 1. Data controller
 **Name:** Ruha Dávid  
-**Postal address:** 9124 Gyömöre, Pince sor 98., Hungary  
 **Email:** ruhadavid@gmail.com  
 **App:** RIVAL – Challenge your friends.
 
