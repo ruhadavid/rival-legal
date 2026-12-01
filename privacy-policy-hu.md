@@ -3,7 +3,6 @@
 
 ## 1. Adatkezelő
 **Név:** Ruha Dávid  
-**Postai cím:** 9124 Gyömöre, Pince sor 98., Magyarország  
 **E-mail:** ruhadavid@gmail.com  
 **Alkalmazás:** RIVAL – Challenge your friends.
 
